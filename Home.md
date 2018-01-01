@@ -5,3 +5,5 @@ Welcome to the Flask-sso wiki!
 
 我们的主框架是flask，flask对于每个请求(url)都会新建一个线程进行处理。
 测试POST，GET请求的时候，可以使用`curl`，也可以使用[postman](http://lucia.xicp.cn/2016/05/21/test/postman%E7%AC%94%E8%AE%B0/)。
+
+对于RESTful API，可以参考[这个文档](http://www.pythondoc.com/flask-restful/first.html)来进行设计。
